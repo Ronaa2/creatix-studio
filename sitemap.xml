@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://creatix-studio.fr/</loc></url>
+  <url><loc>https://creatix-studio.fr/studio.html</loc></url>
+  <url><loc>https://creatix-studio.fr/services.html</loc></url>
+  <url><loc>https://creatix-studio.fr/tools.html</loc></url>
+  <url><loc>https://creatix-studio.fr/lab.html</loc></url>
+  <url><loc>https://creatix-studio.fr/infinityplay.html</loc></url>
+  <url><loc>https://creatix-studio.fr/projets.html</loc></url>
+  <url><loc>https://creatix-studio.fr/contact.html</loc></url>
 </urlset>

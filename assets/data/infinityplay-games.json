@@ -1,0 +1,19 @@
+{
+  "synced_at": "2026-12-05T14:19:05.609Z",
+  "source": "https://infinityplay.itch.io/",
+  "games": [
+    {
+      "id": 3466223,
+      "title": "CyberBreak",
+      "short_text": "A realistic hacking game with simple instructions. Play in English or French—no special keys to memorize. 💻🕹️",
+      "url": "https://infinityplay.itch.io/cyberbreak",
+      "cover_url": "https://img.itch.zone/aW1nLzIwNjg4NjkzLnBuZw==/315x250%23c/ygH35Y.png",
+      "classification": "game",
+      "published_at": "2025-04-12 07:52:26",
+      "platforms": [
+        "Web",
+        "Windows"
+      ]
+    }
+  ]
+}
